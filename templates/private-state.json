@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "project": "dog-adoption-monitor",
+  "revision": 0,
+  "updated_at": null,
+  "profile": {
+    "confirmed": false,
+    "confirmed_at": null,
+    "geography": {
+      "origin": null,
+      "distance_metric": null,
+      "max_distance": null,
+      "unit": null,
+      "travel_method": null
+    },
+    "requirements": {},
+    "preferences": {},
+    "readiness": null,
+    "schedule": null
+  },
+  "sources": [],
+  "candidates": [],
+  "cycles": [],
+  "last_run": null
+}

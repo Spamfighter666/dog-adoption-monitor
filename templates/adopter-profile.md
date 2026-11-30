@@ -17,3 +17,5 @@
 - Trusted or excluded rescue sources:
 - Recurrence / time / reporting and notification preferences:
 - Unresolved questions:
+- Distance metric (straight line / travel distance / time), travel method and approximate origin:
+- Authorized private state destination (optional; no secrets):

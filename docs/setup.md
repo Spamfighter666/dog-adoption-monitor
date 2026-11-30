@@ -7,3 +7,7 @@
 5. If your platform supports scheduled tasks, create your own task using `prompts/scheduled-task.md` after onboarding and choose your own schedule and timezone. A scheduled prompt cannot by itself guarantee state persistence or notification delivery. Verify successful scheduling and the first run. Otherwise, run manually.
 
 Use a current model with web research and sufficient reasoning for evidence checks. Optional capabilities (images, file writing, integrations, scheduling) vary by platform and account. Never claim an action succeeded without tool confirmation. These Markdown files are portable instructions, not executable software or an installable plugin. No shared task link is supplied in this release candidate.
+
+## RC.2 portable state and scheduler setup
+
+Follow [private-state.md](private-state.md). Begin with a blank snapshot from `../templates/private-state.json`; choose an authorized private location and explicitly grant access only if needed. Verify a manual save and reload before scheduling. Confirm cadence and timezone; test one scheduled run, read its saved revision back, then test a second run using that revision. Check actual delivery on the receiving device; a scheduler status alone is not proof of notification delivery. If storage is unavailable or the task cannot read it, use manual export/import, not implied automation. Do not publish completed state or assume all platforms support tasks.
