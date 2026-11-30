@@ -1,0 +1,5 @@
+# RC.2 initial regression and storage contract checks — 2026-11-30
+
+Verified version, README, independent starter including exact skill/template/state guide, blank JSON state, and a limited credential/email scan by re-reading committed content. All five checks passed per repository. A deterministic JavaScript reference calculation using this project's schema and synthetic seed demonstrated 6/6 checks: serialization, wrongProjectRejected, negativeRevisionRejected, staleRevisionRejected, duplicateRunRejected, nextRevisionAllowed. This is a reference validation of the expected contract, not proof that the AI follows it or that actual durable state and task delivery work.
+
+Scheduler test seed: `tests/scheduler-fixture/seed.json` (fictional only). Two separately scheduled runs will create immutable phase snapshots under this folder; no real personal state, purchases, rescue contacts, or existing automations are in scope. Do not treat task creation as execution. Independent RC.2 prompt regression and device receipt remain pending.
