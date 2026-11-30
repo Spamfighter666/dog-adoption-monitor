@@ -1,0 +1,3 @@
+# Dog adoption monitoring task
+
+Follow `SKILL.md` using the user's confirmed private profile, source register and previous listing register. Check current listings at vetted organizations, record source coverage, apply hard requirements first, classify and deduplicate, and report only meaningful new or materially changed matches unless the user requests otherwise. Distinguish test and active runs. If previous state is inaccessible, report a new baseline; do not claim change tracking. Do not contact shelters, submit applications, or pay fees. If the profile is unavailable, begin onboarding. Establish the recurrence, readiness date, timezone and notification preferences with the user; verify actual scheduling.

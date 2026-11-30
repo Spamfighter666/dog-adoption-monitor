@@ -1,2 +1,24 @@
-# dog-adoption-monitor
-A customizable AI-powered dog adoption monitor that searches shelters and rescue organizations for dogs matching your lifestyle, location and preferences. Evaluates temperament, age, size, health and suitability, verifies listings, eliminates duplicates and tracks newly available dogs to help you find the right companion.
+# Dog Adoption Monitor
+
+An evidence-based, customizable workflow for locating suitable adoptable dogs, vetting local rescues, verifying listings, classifying compatibility and tracking changes.
+
+**Version:** 1.1.0-rc.1 (public release candidate, 2026-11-30)  
+**Status:** Documentation and prompt package; live platform validation pending.
+
+## Quick start
+
+Read [SKILL.md](SKILL.md), use the blank files in `templates/`, and follow [setup](docs/setup.md). Begin a new AI conversation with the skill instructions and ask it to onboard you. Once configured, use the scheduled-task prompt if your assistant supports scheduling. Keep your personal profile and monitoring history outside the public repository.
+
+## Contents
+
+- `SKILL.md`: canonical workflow instructions
+- `prompts/scheduled-task.md`: generic recurring-run instructions
+- `templates/`: blank private-state templates
+- `examples/`: fictional sample configuration
+- `tests/acceptance.md`: acceptance scenarios, not executed test results
+- `docs/setup.md`: platform-neutral setup and limitations
+- `CHANGELOG.md` and `VERSION`: version tracking
+
+## License and contributions
+
+Distributed under the [MIT License](LICENSE). Retain the copyright and permission notice as required by the license. Contributions should use synthetic examples and must not include personal data, credentials or copied proprietary material.
