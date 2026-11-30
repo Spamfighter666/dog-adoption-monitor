@@ -3,3 +3,7 @@ private/
 .env
 .env.*
 !.env.example
+*.local.json
+*.private.json
+*.private.md
+state/
